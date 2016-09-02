@@ -9,6 +9,6 @@ You can set these variables in `.profile` by following [How do I set environment
 
 Once set, you can check it using REPL
 
-
+![REPL](https://github.com/sridharrajs/ynbt/blob/master/imgs/environment-variables.png)
 
 You can see the values of `NODE_ENV` & `MY_SECRET`.
