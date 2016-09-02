@@ -1,1 +1,5 @@
-Welcome to the ynbt wiki!
+Welcome to the YNBT wiki!
+
+How to setup Environment variables
+
+
